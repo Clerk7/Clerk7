@@ -3,4 +3,4 @@
 
 - I’m currently learning C/C++ 
 - Pronouns: He/Him
-- Fun fact: My major in my course sucks
+- Fun fact: My major teacher in my course sucks
